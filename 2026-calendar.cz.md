@@ -999,7 +999,7 @@ I v cílovém přístavu Jektvik bylo co pozorovat, pár minut jsem tam strávil
 
 ---
 
-![Tjongsfjorden](cal2026/49-2025-08-29_115218_2k.jpg
+![Tjongsfjorden](cal2026/49-2025-08-29_115218_2k.jpg)
 
 <a id="49"></a>
 ## NO Týden 49: Tjongsfjorden
