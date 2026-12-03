@@ -996,3 +996,32 @@ I v cílovém přístavu Jektvik bylo co pozorovat, pár minut jsem tam strávil
 <https://peakvisor.com/peak/telnestinden.html>
 
 <https://havspor.no/en/stopp/kilboghamn-ferjekai>
+
+---
+
+![Tjongsfjorden](cal2026/49-2025-08-29_115218_2k.jpg
+
+<a id="49"></a>
+## NO Týden 49: Tjongsfjorden
+
+Další fotografie z posledního dne za polárním kruhem a v Norsku. Od Jektviku (cíl trajektu) jsem pokračoval dál na sever po silnici č. 17. Za prvním tunelem se ukázal krásný pohled na Tjongsfjorden a nad ním skalnaté vrcholky. Zastavil jsem se na odpočívadle Arhågen (někdo ho nazývá Lisivka) dobře vybaveným pro piknik. Zaujal mne výhled na protější břeh fjordu a horu Hesten (768 m) se dvěma vrcholy. Věděl jsem, že kolem ní později pojedu, pohled z dálky je ovšem lepší. Počasí mi přálo, polední slunce kreslilo na skalách hezké stíny.
+
+Dál jsem pokračoval kolem vesnice Tjong, po které je fjord pojmenován, na další trajekt a pak dál přes Glomfjord na sever. V podstatě jsem objížděl rozsáhlý ledovec Svartisen, ale o něm až příště.
+
+Poslední den na silnici č. 17 mi připravil mnoho krásných výhledů. Bylo velmi těžké vybírat nejlepší fotografie: například nádherný pohled podél pobřežní cesty ještě před trajektem (poblíž ostrova Aldra) jsem do kalendáře nedal, protože jsem jej už použil na PF 2026... Viz poslední odkaz.
+
+Pokud byste to všechno chtěli vidět, musíte se sami do Norska vypravit, celá "Pobřežní silnice" (Kystriksveien) má přes 600 km a vede ze Steinkjer až do Bodø (kam jsem téměř sám dojel). Stačí mít trochu štěstí na počasí, a získáte nezapomenutelné zážitky.
+
+<https://en.wikipedia.org/wiki/Tjongsfjorden>
+
+<https://peakbook.org/no/peakbook-element/7749/no/Hesten.html>
+
+<https://en.wikipedia.org/wiki/Glomfjord>
+
+<https://en.wikipedia.org/wiki/Norwegian_County_Road_17>
+
+<https://en.wikipedia.org/wiki/Bod%C3%B8_(town)>
+
+<https://en.wikipedia.org/wiki/Steinkjer_(town)>
+
+<https://www.instagram.com/p/DSqL6BqjMzv/>
