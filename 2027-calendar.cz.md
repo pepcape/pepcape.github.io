@@ -19,7 +19,7 @@ Potřeboval jsem přejet ze Švédska do Dánska a tentokrát jsem si zvolil ces
 ![Göhren](cal2027/53-2026-07-04_150022_2k.jpg)
 
 <a id="53"></a>
-## DK Týden 53: Göhren
+## DE Týden 53: Göhren
 
 ---
 
