@@ -16,7 +16,7 @@ from PIL import Image
 #   Path("docs/fotokniha.md")
 #   Path("book/fotokniha.md")
 #   Path("some/other/dir/fotokniha.md")
-SOURCE_MD = Path("2026-calendar.cz.md")
+SOURCE_MD = Path("2027-calendar.cz.md")
 
 # Veřejná URL stránky, na kterou mají QR kódy odkazovat.
 # Musí to být URL bez koncového #anchor.
